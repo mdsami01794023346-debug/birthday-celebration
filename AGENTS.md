@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Keep the migrated birthday experience under `src/birthday/` so its scene, editing, audio, storage, and sharing stay isolated from the TanStack routing shell.

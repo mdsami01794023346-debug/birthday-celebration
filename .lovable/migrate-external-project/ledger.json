@@ -2,18 +2,18 @@
   "source": "github",
   "repository": "https://github.com/mdsami01794023346-debug/barthday",
   "capabilities": [
-    { "capability": "application code and routes", "source": "React/Vite single-page birthday experience", "outcome": "migrate", "status": "pending", "next_action": "Recreate the single-page experience in the existing TanStack app." },
+    { "capability": "application code and routes", "source": "React/Vite single-page birthday experience with countdown, kinetic canvas, cat surprise, customization, audio, saved cards, QR sharing, and standalone HTML export", "outcome": "migrate", "status": "verified", "next_action": "Verified the restored experience in the preview on mobile and desktop." },
     { "capability": "schema", "source": "none detected", "outcome": "none", "status": "verified", "next_action": "No database schema exists in the source." },
     { "capability": "records", "source": "none detected", "outcome": "none", "status": "verified", "next_action": "No application records or record export are needed." },
     { "capability": "auth identities", "source": "none detected", "outcome": "none", "status": "verified", "next_action": "The source has no sign-in or user account flow." },
     { "capability": "authorization", "source": "none detected", "outcome": "none", "status": "verified", "next_action": "The source has no protected roles or records." },
-    { "capability": "uploaded file bytes", "source": "bundled birthday photos and video", "outcome": "migrate", "status": "pending", "next_action": "Copy used bundled media into the app and verify it renders." },
-    { "capability": "external providers", "source": "none detected; browser-generated audio and local QR codes", "outcome": "none", "status": "verified", "next_action": "No provider account or credential is needed." },
+    { "capability": "uploaded file bytes", "source": "four images and one video are bundled but have no application references; the running experience draws its scene and kittens in canvas/SVG", "outcome": "none", "status": "verified", "next_action": "No bundled media is required by the source application." },
+    { "capability": "external providers", "source": "browser-generated audio and local QR codes; Gemini package and environment variable are unused by application code", "outcome": "none", "status": "verified", "next_action": "No provider account or credential is needed for the inspected experience." },
     { "capability": "public endpoints", "source": "none detected", "outcome": "none", "status": "verified", "next_action": "No public API endpoints exist in the source." },
     { "capability": "callbacks and webhooks", "source": "none detected", "outcome": "none", "status": "verified", "next_action": "No callbacks or webhooks exist in the source." },
     { "capability": "schedules", "source": "none detected", "outcome": "none", "status": "verified", "next_action": "No scheduled jobs exist in the source." },
     { "capability": "secrets", "source": "none detected", "outcome": "none", "status": "verified", "next_action": "No user-owned secrets are required." },
-    { "capability": "cutover", "source": "new Lovable preview", "outcome": "recreate", "status": "pending", "next_action": "Verify the new preview; repository/provider cutover was not requested." },
-    { "capability": "verification", "source": "source feature checklist", "outcome": "verify", "status": "pending", "next_action": "Exercise countdown, editing, persistence, audio, QR sharing, and standalone export." }
+    { "capability": "cutover", "source": "new Lovable preview", "outcome": "recreate", "status": "pending", "next_action": "Production publishing and replacement of the original project were not requested." },
+    { "capability": "verification", "source": "source feature checklist", "outcome": "verify", "status": "verified", "next_action": "Verified countdown, editing, persistence, audio toggling, recipient share links, QR PNG, standalone HTML, cat animation, and mobile/desktop rendering." }
   ]
 }
