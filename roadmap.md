@@ -6,3 +6,10 @@
 - [x] Update the migration ledger with verified capabilities and remaining cutover status.
 
 Production publishing and replacement of the original project remain outside this request.
+
+## Celebration enhancements
+
+- [ ] Add tap-triggered fireworks and an Open envelope that reveals the configured message.
+- [ ] Add a general celebration design alongside the existing occasion templates.
+- [ ] Keep share links and standalone gift exports working with the enhancements.
+- [ ] Verify desktop/mobile behavior and relevant scene tests.
